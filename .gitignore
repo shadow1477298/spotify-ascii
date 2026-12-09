@@ -1,0 +1,13 @@
+# Secrets / local config
+config.json
+.spotify_cache.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
